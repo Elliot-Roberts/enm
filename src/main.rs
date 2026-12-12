@@ -27,5 +27,5 @@ async fn main() -> anyhow::Result<()> {
     let cli = Cli::parse();
     trace!(?cli);
 
-    return sys::hello(&cli.interface);
+    return sys::hello(&cli.interface).await;
 }
